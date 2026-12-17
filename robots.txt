@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://eloi-portfolio.iraguhaeloi40.workers.dev/sitemap.xml
